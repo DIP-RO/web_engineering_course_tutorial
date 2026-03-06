@@ -46,7 +46,7 @@ export default function CourseOutline() {
               </p>
               <div className="bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-500 p-4 rounded">
                 <p className="text-sm text-blue-900 dark:text-blue-200">
-                  <strong>Key Point:</strong> HTML is not a programming language - it's a markup language 
+                  <strong>Key Point:</strong> HTML is not a programming language - it&apos;s a markup language 
                   that tells browsers how to structure the content on your web pages.
                 </p>
               </div>
@@ -209,7 +209,7 @@ export default function CourseOutline() {
                 Images (&lt;img&gt;)
               </h4>
               <p className="text-gray-700 dark:text-gray-300 mb-4">
-                The &lt;img&gt; tag embeds images. It's a self-closing tag with src and alt attributes.
+                The &lt;img&gt; tag embeds images. It&apos;s a self-closing tag with src and alt attributes.
               </p>
               <CodeBlock
                 language="html"
@@ -864,7 +864,7 @@ padding-left: 30px;`}
                 Complete Example: Styled Card
               </h4>
               <p className="text-gray-700 dark:text-gray-300 mb-4">
-                Let's create a beautiful card component using CSS.
+                Let&apos;s create a beautiful card component using CSS.
               </p>
               <CodeBlock
                 language="html"
@@ -1306,7 +1306,7 @@ echo multiply(4, 5);  // Outputs: 20
                 Form Handling Example
               </h4>
               <p className="text-gray-700 dark:text-gray-300 mb-4">
-                PHP can process form data submitted by users. Here's a complete example:
+                PHP can process form data submitted by users. Here&apos;s a complete example:
               </p>
               <CodeBlock
                 language="html"

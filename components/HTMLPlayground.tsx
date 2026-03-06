@@ -64,14 +64,14 @@ export default function HTMLPlayground() {
             />
           ) : (
             <div className="w-full h-96 bg-gray-100 dark:bg-slate-800 border border-gray-300 dark:border-gray-600 rounded-lg flex items-center justify-center text-gray-500 dark:text-gray-400">
-              Click "Run Code" to see the preview
+              Click &quot;Run Code&quot; to see the preview
             </div>
           )}
         </div>
       </div>
 
       <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
-        💡 Tip: Try modifying the HTML code and click "Run Code" to see the changes!
+        💡 Tip: Try modifying the HTML code and click &quot;Run Code&quot; to see the changes!
       </p>
     </div>
   );

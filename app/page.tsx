@@ -207,7 +207,7 @@ export default function Home() {
               viewport={{ once: true }}
               className="bg-gradient-to-br from-primary-500 to-primary-700 p-8 rounded-2xl shadow-2xl text-white"
             >
-              <h3 className="text-2xl font-bold mb-6">What You'll Learn</h3>
+              <h3 className="text-2xl font-bold mb-6">What You&apos;ll Learn</h3>
               <ul className="space-y-3">
                 {learningOutcomes.map((outcome, index) => (
                   <motion.li
